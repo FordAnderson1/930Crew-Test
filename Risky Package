@@ -1,0 +1,5 @@
+git checkout -b test-risky-package
+npm install eslint-scope@3.7.2  # This version had a known security incident
+git add .
+git commit -m "Test: Add package with known issues"
+git push origin test-risky-package
